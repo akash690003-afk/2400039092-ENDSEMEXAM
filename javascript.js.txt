@@ -1,0 +1,42 @@
+export default function Home() {
+  return (
+    <div style={{ fontFamily: "Arial, sans-serif" }}>
+      
+      {/* Header */}
+      <header style={{ backgroundColor: "#0b3c91", color: "white", padding: "20px", textAlign: "center" }}>
+        <h1>KL University</h1>
+      </header>
+
+      {/* Main */}
+      <main style={{ padding: "20px", textAlign: "center" }}>
+        <h2>Welcome to KL University</h2>
+
+        {/* Image */}
+        <img
+          src="/kl.jpg"
+          alt="KL University Campus"
+          style={{ width: "100%", maxWidth: "700px", margin: "20px 0" }}
+        />
+
+        <p>
+          KL University is a reputed educational institution focused on quality
+          education, innovation, and research.
+        </p>
+
+        <h3>Courses Offered</h3>
+        <ul style={{ listStyle: "none", padding: 0 }}>
+          <li>B.Tech</li>
+          <li>M.Tech</li>
+          <li>MBA</li>
+          <li>Ph.D</li>
+        </ul>
+      </main>
+
+      {/* Footer */}
+      <footer style={{ backgroundColor: "#f2f2f2", padding: "10px", textAlign: "center" }}>
+        <p>© 2026 KL University</p>
+      </footer>
+
+    </div>
+  );
+}
